@@ -1,0 +1,2024 @@
+<?xml version="1.0" ?>
+<!--Your use of Intel Corporation's design tools, logic functions 
+and other software and tools, and any partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Intel Program License 
+Subscription Agreement, the Intel Quartus Prime License Agreement,
+the Intel FPGA IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Intel and sold by Intel or its authorized distributors.  Please
+refer to the applicable agreement for further details, at
+https://fpgasoftware.intel.com/eula.-->
+<ipxact:component xmlns:altera="http://www.altera.com/XMLSchema/IPXact2014/extensions" xmlns:ipxact="http://www.accellera.org/XMLSchema/IPXACT/1685-2014">
+  <ipxact:vendor>Intel Corporation</ipxact:vendor>
+  <ipxact:library>lvds</ipxact:library>
+  <ipxact:name>intel_lvds_0</ipxact:name>
+  <ipxact:version>23.1.0</ipxact:version>
+  <ipxact:busInterfaces>
+    <ipxact:busInterface>
+      <ipxact:name>inclock</ipxact:name>
+      <ipxact:busType vendor="intel" library="intel" name="conduit" version="24.1"></ipxact:busType>
+      <ipxact:abstractionTypes>
+        <ipxact:abstractionType>
+          <ipxact:abstractionRef vendor="intel" library="intel" name="conduit" version="24.1"></ipxact:abstractionRef>
+          <ipxact:portMaps>
+            <ipxact:portMap>
+              <ipxact:logicalPort>
+                <ipxact:name>export</ipxact:name>
+              </ipxact:logicalPort>
+              <ipxact:physicalPort>
+                <ipxact:name>inclock</ipxact:name>
+              </ipxact:physicalPort>
+            </ipxact:portMap>
+          </ipxact:portMaps>
+        </ipxact:abstractionType>
+      </ipxact:abstractionTypes>
+      <ipxact:slave></ipxact:slave>
+      <ipxact:parameters>
+        <ipxact:parameter parameterId="associatedClock" type="string">
+          <ipxact:name>associatedClock</ipxact:name>
+          <ipxact:displayName>associatedClock</ipxact:displayName>
+          <ipxact:value></ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="associatedReset" type="string">
+          <ipxact:name>associatedReset</ipxact:name>
+          <ipxact:displayName>associatedReset</ipxact:displayName>
+          <ipxact:value></ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="prSafe" type="bit">
+          <ipxact:name>prSafe</ipxact:name>
+          <ipxact:displayName>Partial Reconfiguration Safe</ipxact:displayName>
+          <ipxact:value>false</ipxact:value>
+        </ipxact:parameter>
+      </ipxact:parameters>
+      <ipxact:vendorExtensions>
+        <altera:altera_assignments>
+          <ipxact:parameters>
+            <ipxact:parameter parameterId="ui.blockdiagram.direction" type="string">
+              <ipxact:name>ui.blockdiagram.direction</ipxact:name>
+              <ipxact:value>INPUT</ipxact:value>
+            </ipxact:parameter>
+          </ipxact:parameters>
+        </altera:altera_assignments>
+      </ipxact:vendorExtensions>
+    </ipxact:busInterface>
+    <ipxact:busInterface>
+      <ipxact:name>pll_areset</ipxact:name>
+      <ipxact:busType vendor="intel" library="intel" name="conduit" version="24.1"></ipxact:busType>
+      <ipxact:abstractionTypes>
+        <ipxact:abstractionType>
+          <ipxact:abstractionRef vendor="intel" library="intel" name="conduit" version="24.1"></ipxact:abstractionRef>
+          <ipxact:portMaps>
+            <ipxact:portMap>
+              <ipxact:logicalPort>
+                <ipxact:name>export</ipxact:name>
+              </ipxact:logicalPort>
+              <ipxact:physicalPort>
+                <ipxact:name>pll_areset</ipxact:name>
+              </ipxact:physicalPort>
+            </ipxact:portMap>
+          </ipxact:portMaps>
+        </ipxact:abstractionType>
+      </ipxact:abstractionTypes>
+      <ipxact:slave></ipxact:slave>
+      <ipxact:parameters>
+        <ipxact:parameter parameterId="associatedClock" type="string">
+          <ipxact:name>associatedClock</ipxact:name>
+          <ipxact:displayName>associatedClock</ipxact:displayName>
+          <ipxact:value></ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="associatedReset" type="string">
+          <ipxact:name>associatedReset</ipxact:name>
+          <ipxact:displayName>associatedReset</ipxact:displayName>
+          <ipxact:value></ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="prSafe" type="bit">
+          <ipxact:name>prSafe</ipxact:name>
+          <ipxact:displayName>Partial Reconfiguration Safe</ipxact:displayName>
+          <ipxact:value>false</ipxact:value>
+        </ipxact:parameter>
+      </ipxact:parameters>
+      <ipxact:vendorExtensions>
+        <altera:altera_assignments>
+          <ipxact:parameters>
+            <ipxact:parameter parameterId="ui.blockdiagram.direction" type="string">
+              <ipxact:name>ui.blockdiagram.direction</ipxact:name>
+              <ipxact:value>INPUT</ipxact:value>
+            </ipxact:parameter>
+          </ipxact:parameters>
+        </altera:altera_assignments>
+      </ipxact:vendorExtensions>
+    </ipxact:busInterface>
+    <ipxact:busInterface>
+      <ipxact:name>coreclock</ipxact:name>
+      <ipxact:busType vendor="intel" library="intel" name="conduit" version="24.1"></ipxact:busType>
+      <ipxact:abstractionTypes>
+        <ipxact:abstractionType>
+          <ipxact:abstractionRef vendor="intel" library="intel" name="conduit" version="24.1"></ipxact:abstractionRef>
+          <ipxact:portMaps>
+            <ipxact:portMap>
+              <ipxact:logicalPort>
+                <ipxact:name>export</ipxact:name>
+              </ipxact:logicalPort>
+              <ipxact:physicalPort>
+                <ipxact:name>coreclock</ipxact:name>
+              </ipxact:physicalPort>
+            </ipxact:portMap>
+          </ipxact:portMaps>
+        </ipxact:abstractionType>
+      </ipxact:abstractionTypes>
+      <ipxact:slave></ipxact:slave>
+      <ipxact:parameters>
+        <ipxact:parameter parameterId="associatedClock" type="string">
+          <ipxact:name>associatedClock</ipxact:name>
+          <ipxact:displayName>associatedClock</ipxact:displayName>
+          <ipxact:value></ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="associatedReset" type="string">
+          <ipxact:name>associatedReset</ipxact:name>
+          <ipxact:displayName>associatedReset</ipxact:displayName>
+          <ipxact:value></ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="prSafe" type="bit">
+          <ipxact:name>prSafe</ipxact:name>
+          <ipxact:displayName>Partial Reconfiguration Safe</ipxact:displayName>
+          <ipxact:value>false</ipxact:value>
+        </ipxact:parameter>
+      </ipxact:parameters>
+      <ipxact:vendorExtensions>
+        <altera:altera_assignments>
+          <ipxact:parameters>
+            <ipxact:parameter parameterId="ui.blockdiagram.direction" type="string">
+              <ipxact:name>ui.blockdiagram.direction</ipxact:name>
+              <ipxact:value>OUTPUT</ipxact:value>
+            </ipxact:parameter>
+          </ipxact:parameters>
+        </altera:altera_assignments>
+      </ipxact:vendorExtensions>
+    </ipxact:busInterface>
+    <ipxact:busInterface>
+      <ipxact:name>pll_locked</ipxact:name>
+      <ipxact:busType vendor="intel" library="intel" name="conduit" version="24.1"></ipxact:busType>
+      <ipxact:abstractionTypes>
+        <ipxact:abstractionType>
+          <ipxact:abstractionRef vendor="intel" library="intel" name="conduit" version="24.1"></ipxact:abstractionRef>
+          <ipxact:portMaps>
+            <ipxact:portMap>
+              <ipxact:logicalPort>
+                <ipxact:name>export</ipxact:name>
+              </ipxact:logicalPort>
+              <ipxact:physicalPort>
+                <ipxact:name>pll_locked</ipxact:name>
+              </ipxact:physicalPort>
+            </ipxact:portMap>
+          </ipxact:portMaps>
+        </ipxact:abstractionType>
+      </ipxact:abstractionTypes>
+      <ipxact:slave></ipxact:slave>
+      <ipxact:parameters>
+        <ipxact:parameter parameterId="associatedClock" type="string">
+          <ipxact:name>associatedClock</ipxact:name>
+          <ipxact:displayName>associatedClock</ipxact:displayName>
+          <ipxact:value></ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="associatedReset" type="string">
+          <ipxact:name>associatedReset</ipxact:name>
+          <ipxact:displayName>associatedReset</ipxact:displayName>
+          <ipxact:value></ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="prSafe" type="bit">
+          <ipxact:name>prSafe</ipxact:name>
+          <ipxact:displayName>Partial Reconfiguration Safe</ipxact:displayName>
+          <ipxact:value>false</ipxact:value>
+        </ipxact:parameter>
+      </ipxact:parameters>
+      <ipxact:vendorExtensions>
+        <altera:altera_assignments>
+          <ipxact:parameters>
+            <ipxact:parameter parameterId="ui.blockdiagram.direction" type="string">
+              <ipxact:name>ui.blockdiagram.direction</ipxact:name>
+              <ipxact:value>OUTPUT</ipxact:value>
+            </ipxact:parameter>
+          </ipxact:parameters>
+        </altera:altera_assignments>
+      </ipxact:vendorExtensions>
+    </ipxact:busInterface>
+    <ipxact:busInterface>
+      <ipxact:name>tx_in</ipxact:name>
+      <ipxact:busType vendor="intel" library="intel" name="conduit" version="24.1"></ipxact:busType>
+      <ipxact:abstractionTypes>
+        <ipxact:abstractionType>
+          <ipxact:abstractionRef vendor="intel" library="intel" name="conduit" version="24.1"></ipxact:abstractionRef>
+          <ipxact:portMaps>
+            <ipxact:portMap>
+              <ipxact:logicalPort>
+                <ipxact:name>export</ipxact:name>
+              </ipxact:logicalPort>
+              <ipxact:physicalPort>
+                <ipxact:name>tx_in</ipxact:name>
+              </ipxact:physicalPort>
+            </ipxact:portMap>
+          </ipxact:portMaps>
+        </ipxact:abstractionType>
+      </ipxact:abstractionTypes>
+      <ipxact:slave></ipxact:slave>
+      <ipxact:parameters>
+        <ipxact:parameter parameterId="associatedClock" type="string">
+          <ipxact:name>associatedClock</ipxact:name>
+          <ipxact:displayName>associatedClock</ipxact:displayName>
+          <ipxact:value></ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="associatedReset" type="string">
+          <ipxact:name>associatedReset</ipxact:name>
+          <ipxact:displayName>associatedReset</ipxact:displayName>
+          <ipxact:value></ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="prSafe" type="bit">
+          <ipxact:name>prSafe</ipxact:name>
+          <ipxact:displayName>Partial Reconfiguration Safe</ipxact:displayName>
+          <ipxact:value>false</ipxact:value>
+        </ipxact:parameter>
+      </ipxact:parameters>
+      <ipxact:vendorExtensions>
+        <altera:altera_assignments>
+          <ipxact:parameters>
+            <ipxact:parameter parameterId="ui.blockdiagram.direction" type="string">
+              <ipxact:name>ui.blockdiagram.direction</ipxact:name>
+              <ipxact:value>INPUT</ipxact:value>
+            </ipxact:parameter>
+          </ipxact:parameters>
+        </altera:altera_assignments>
+      </ipxact:vendorExtensions>
+    </ipxact:busInterface>
+    <ipxact:busInterface>
+      <ipxact:name>tx_out_p</ipxact:name>
+      <ipxact:busType vendor="intel" library="intel" name="conduit" version="24.1"></ipxact:busType>
+      <ipxact:abstractionTypes>
+        <ipxact:abstractionType>
+          <ipxact:abstractionRef vendor="intel" library="intel" name="conduit" version="24.1"></ipxact:abstractionRef>
+          <ipxact:portMaps>
+            <ipxact:portMap>
+              <ipxact:logicalPort>
+                <ipxact:name>export</ipxact:name>
+              </ipxact:logicalPort>
+              <ipxact:physicalPort>
+                <ipxact:name>tx_out_p</ipxact:name>
+              </ipxact:physicalPort>
+            </ipxact:portMap>
+          </ipxact:portMaps>
+        </ipxact:abstractionType>
+      </ipxact:abstractionTypes>
+      <ipxact:slave></ipxact:slave>
+      <ipxact:parameters>
+        <ipxact:parameter parameterId="associatedClock" type="string">
+          <ipxact:name>associatedClock</ipxact:name>
+          <ipxact:displayName>associatedClock</ipxact:displayName>
+          <ipxact:value></ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="associatedReset" type="string">
+          <ipxact:name>associatedReset</ipxact:name>
+          <ipxact:displayName>associatedReset</ipxact:displayName>
+          <ipxact:value></ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="prSafe" type="bit">
+          <ipxact:name>prSafe</ipxact:name>
+          <ipxact:displayName>Partial Reconfiguration Safe</ipxact:displayName>
+          <ipxact:value>false</ipxact:value>
+        </ipxact:parameter>
+      </ipxact:parameters>
+      <ipxact:vendorExtensions>
+        <altera:altera_assignments>
+          <ipxact:parameters>
+            <ipxact:parameter parameterId="ui.blockdiagram.direction" type="string">
+              <ipxact:name>ui.blockdiagram.direction</ipxact:name>
+              <ipxact:value>OUTPUT</ipxact:value>
+            </ipxact:parameter>
+          </ipxact:parameters>
+        </altera:altera_assignments>
+      </ipxact:vendorExtensions>
+    </ipxact:busInterface>
+    <ipxact:busInterface>
+      <ipxact:name>tx_out_n</ipxact:name>
+      <ipxact:busType vendor="intel" library="intel" name="conduit" version="24.1"></ipxact:busType>
+      <ipxact:abstractionTypes>
+        <ipxact:abstractionType>
+          <ipxact:abstractionRef vendor="intel" library="intel" name="conduit" version="24.1"></ipxact:abstractionRef>
+          <ipxact:portMaps>
+            <ipxact:portMap>
+              <ipxact:logicalPort>
+                <ipxact:name>export</ipxact:name>
+              </ipxact:logicalPort>
+              <ipxact:physicalPort>
+                <ipxact:name>tx_out_n</ipxact:name>
+              </ipxact:physicalPort>
+            </ipxact:portMap>
+          </ipxact:portMaps>
+        </ipxact:abstractionType>
+      </ipxact:abstractionTypes>
+      <ipxact:slave></ipxact:slave>
+      <ipxact:parameters>
+        <ipxact:parameter parameterId="associatedClock" type="string">
+          <ipxact:name>associatedClock</ipxact:name>
+          <ipxact:displayName>associatedClock</ipxact:displayName>
+          <ipxact:value></ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="associatedReset" type="string">
+          <ipxact:name>associatedReset</ipxact:name>
+          <ipxact:displayName>associatedReset</ipxact:displayName>
+          <ipxact:value></ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="prSafe" type="bit">
+          <ipxact:name>prSafe</ipxact:name>
+          <ipxact:displayName>Partial Reconfiguration Safe</ipxact:displayName>
+          <ipxact:value>false</ipxact:value>
+        </ipxact:parameter>
+      </ipxact:parameters>
+      <ipxact:vendorExtensions>
+        <altera:altera_assignments>
+          <ipxact:parameters>
+            <ipxact:parameter parameterId="ui.blockdiagram.direction" type="string">
+              <ipxact:name>ui.blockdiagram.direction</ipxact:name>
+              <ipxact:value>OUTPUT</ipxact:value>
+            </ipxact:parameter>
+          </ipxact:parameters>
+        </altera:altera_assignments>
+      </ipxact:vendorExtensions>
+    </ipxact:busInterface>
+    <ipxact:busInterface>
+      <ipxact:name>tx_outclock_p</ipxact:name>
+      <ipxact:busType vendor="intel" library="intel" name="conduit" version="24.1"></ipxact:busType>
+      <ipxact:abstractionTypes>
+        <ipxact:abstractionType>
+          <ipxact:abstractionRef vendor="intel" library="intel" name="conduit" version="24.1"></ipxact:abstractionRef>
+          <ipxact:portMaps>
+            <ipxact:portMap>
+              <ipxact:logicalPort>
+                <ipxact:name>export</ipxact:name>
+              </ipxact:logicalPort>
+              <ipxact:physicalPort>
+                <ipxact:name>tx_outclock_p</ipxact:name>
+              </ipxact:physicalPort>
+            </ipxact:portMap>
+          </ipxact:portMaps>
+        </ipxact:abstractionType>
+      </ipxact:abstractionTypes>
+      <ipxact:slave></ipxact:slave>
+      <ipxact:parameters>
+        <ipxact:parameter parameterId="associatedClock" type="string">
+          <ipxact:name>associatedClock</ipxact:name>
+          <ipxact:displayName>associatedClock</ipxact:displayName>
+          <ipxact:value></ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="associatedReset" type="string">
+          <ipxact:name>associatedReset</ipxact:name>
+          <ipxact:displayName>associatedReset</ipxact:displayName>
+          <ipxact:value></ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="prSafe" type="bit">
+          <ipxact:name>prSafe</ipxact:name>
+          <ipxact:displayName>Partial Reconfiguration Safe</ipxact:displayName>
+          <ipxact:value>false</ipxact:value>
+        </ipxact:parameter>
+      </ipxact:parameters>
+      <ipxact:vendorExtensions>
+        <altera:altera_assignments>
+          <ipxact:parameters>
+            <ipxact:parameter parameterId="ui.blockdiagram.direction" type="string">
+              <ipxact:name>ui.blockdiagram.direction</ipxact:name>
+              <ipxact:value>OUTPUT</ipxact:value>
+            </ipxact:parameter>
+          </ipxact:parameters>
+        </altera:altera_assignments>
+      </ipxact:vendorExtensions>
+    </ipxact:busInterface>
+    <ipxact:busInterface>
+      <ipxact:name>tx_outclock_n</ipxact:name>
+      <ipxact:busType vendor="intel" library="intel" name="conduit" version="24.1"></ipxact:busType>
+      <ipxact:abstractionTypes>
+        <ipxact:abstractionType>
+          <ipxact:abstractionRef vendor="intel" library="intel" name="conduit" version="24.1"></ipxact:abstractionRef>
+          <ipxact:portMaps>
+            <ipxact:portMap>
+              <ipxact:logicalPort>
+                <ipxact:name>export</ipxact:name>
+              </ipxact:logicalPort>
+              <ipxact:physicalPort>
+                <ipxact:name>tx_outclock_n</ipxact:name>
+              </ipxact:physicalPort>
+            </ipxact:portMap>
+          </ipxact:portMaps>
+        </ipxact:abstractionType>
+      </ipxact:abstractionTypes>
+      <ipxact:slave></ipxact:slave>
+      <ipxact:parameters>
+        <ipxact:parameter parameterId="associatedClock" type="string">
+          <ipxact:name>associatedClock</ipxact:name>
+          <ipxact:displayName>associatedClock</ipxact:displayName>
+          <ipxact:value></ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="associatedReset" type="string">
+          <ipxact:name>associatedReset</ipxact:name>
+          <ipxact:displayName>associatedReset</ipxact:displayName>
+          <ipxact:value></ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="prSafe" type="bit">
+          <ipxact:name>prSafe</ipxact:name>
+          <ipxact:displayName>Partial Reconfiguration Safe</ipxact:displayName>
+          <ipxact:value>false</ipxact:value>
+        </ipxact:parameter>
+      </ipxact:parameters>
+      <ipxact:vendorExtensions>
+        <altera:altera_assignments>
+          <ipxact:parameters>
+            <ipxact:parameter parameterId="ui.blockdiagram.direction" type="string">
+              <ipxact:name>ui.blockdiagram.direction</ipxact:name>
+              <ipxact:value>OUTPUT</ipxact:value>
+            </ipxact:parameter>
+          </ipxact:parameters>
+        </altera:altera_assignments>
+      </ipxact:vendorExtensions>
+    </ipxact:busInterface>
+  </ipxact:busInterfaces>
+  <ipxact:model>
+    <ipxact:views>
+      <ipxact:view>
+        <ipxact:name>QUARTUS_SYNTH</ipxact:name>
+        <ipxact:envIdentifier>:quartus.altera.com:</ipxact:envIdentifier>
+        <ipxact:componentInstantiationRef>QUARTUS_SYNTH</ipxact:componentInstantiationRef>
+      </ipxact:view>
+    </ipxact:views>
+    <ipxact:instantiations>
+      <ipxact:componentInstantiation>
+        <ipxact:name>QUARTUS_SYNTH</ipxact:name>
+        <ipxact:moduleName>intel_lvds</ipxact:moduleName>
+        <ipxact:fileSetRef>
+          <ipxact:localName>QUARTUS_SYNTH</ipxact:localName>
+        </ipxact:fileSetRef>
+      </ipxact:componentInstantiation>
+    </ipxact:instantiations>
+    <ipxact:ports>
+      <ipxact:port>
+        <ipxact:name>inclock</ipxact:name>
+        <ipxact:wire>
+          <ipxact:direction>in</ipxact:direction>
+          <ipxact:wireTypeDefs>
+            <ipxact:wireTypeDef>
+              <ipxact:typeName>STD_LOGIC</ipxact:typeName>
+              <ipxact:viewRef>QUARTUS_SYNTH</ipxact:viewRef>
+            </ipxact:wireTypeDef>
+          </ipxact:wireTypeDefs>
+        </ipxact:wire>
+      </ipxact:port>
+      <ipxact:port>
+        <ipxact:name>pll_areset</ipxact:name>
+        <ipxact:wire>
+          <ipxact:direction>in</ipxact:direction>
+          <ipxact:wireTypeDefs>
+            <ipxact:wireTypeDef>
+              <ipxact:typeName>STD_LOGIC</ipxact:typeName>
+              <ipxact:viewRef>QUARTUS_SYNTH</ipxact:viewRef>
+            </ipxact:wireTypeDef>
+          </ipxact:wireTypeDefs>
+        </ipxact:wire>
+      </ipxact:port>
+      <ipxact:port>
+        <ipxact:name>coreclock</ipxact:name>
+        <ipxact:wire>
+          <ipxact:direction>out</ipxact:direction>
+          <ipxact:wireTypeDefs>
+            <ipxact:wireTypeDef>
+              <ipxact:typeName>STD_LOGIC</ipxact:typeName>
+              <ipxact:viewRef>QUARTUS_SYNTH</ipxact:viewRef>
+            </ipxact:wireTypeDef>
+          </ipxact:wireTypeDefs>
+        </ipxact:wire>
+      </ipxact:port>
+      <ipxact:port>
+        <ipxact:name>pll_locked</ipxact:name>
+        <ipxact:wire>
+          <ipxact:direction>out</ipxact:direction>
+          <ipxact:wireTypeDefs>
+            <ipxact:wireTypeDef>
+              <ipxact:typeName>STD_LOGIC</ipxact:typeName>
+              <ipxact:viewRef>QUARTUS_SYNTH</ipxact:viewRef>
+            </ipxact:wireTypeDef>
+          </ipxact:wireTypeDefs>
+        </ipxact:wire>
+      </ipxact:port>
+      <ipxact:port>
+        <ipxact:name>tx_in</ipxact:name>
+        <ipxact:wire>
+          <ipxact:direction>in</ipxact:direction>
+          <ipxact:vectors>
+            <ipxact:vector>
+              <ipxact:left>0</ipxact:left>
+              <ipxact:right>63</ipxact:right>
+            </ipxact:vector>
+          </ipxact:vectors>
+          <ipxact:wireTypeDefs>
+            <ipxact:wireTypeDef>
+              <ipxact:typeName>STD_LOGIC_VECTOR</ipxact:typeName>
+              <ipxact:viewRef>QUARTUS_SYNTH</ipxact:viewRef>
+            </ipxact:wireTypeDef>
+          </ipxact:wireTypeDefs>
+        </ipxact:wire>
+      </ipxact:port>
+      <ipxact:port>
+        <ipxact:name>tx_out_p</ipxact:name>
+        <ipxact:wire>
+          <ipxact:direction>out</ipxact:direction>
+          <ipxact:vectors>
+            <ipxact:vector>
+              <ipxact:left>0</ipxact:left>
+              <ipxact:right>15</ipxact:right>
+            </ipxact:vector>
+          </ipxact:vectors>
+          <ipxact:wireTypeDefs>
+            <ipxact:wireTypeDef>
+              <ipxact:typeName>STD_LOGIC_VECTOR</ipxact:typeName>
+              <ipxact:viewRef>QUARTUS_SYNTH</ipxact:viewRef>
+            </ipxact:wireTypeDef>
+          </ipxact:wireTypeDefs>
+        </ipxact:wire>
+      </ipxact:port>
+      <ipxact:port>
+        <ipxact:name>tx_out_n</ipxact:name>
+        <ipxact:wire>
+          <ipxact:direction>out</ipxact:direction>
+          <ipxact:vectors>
+            <ipxact:vector>
+              <ipxact:left>0</ipxact:left>
+              <ipxact:right>15</ipxact:right>
+            </ipxact:vector>
+          </ipxact:vectors>
+          <ipxact:wireTypeDefs>
+            <ipxact:wireTypeDef>
+              <ipxact:typeName>STD_LOGIC_VECTOR</ipxact:typeName>
+              <ipxact:viewRef>QUARTUS_SYNTH</ipxact:viewRef>
+            </ipxact:wireTypeDef>
+          </ipxact:wireTypeDefs>
+        </ipxact:wire>
+      </ipxact:port>
+      <ipxact:port>
+        <ipxact:name>tx_outclock_p</ipxact:name>
+        <ipxact:wire>
+          <ipxact:direction>out</ipxact:direction>
+          <ipxact:wireTypeDefs>
+            <ipxact:wireTypeDef>
+              <ipxact:typeName>STD_LOGIC</ipxact:typeName>
+              <ipxact:viewRef>QUARTUS_SYNTH</ipxact:viewRef>
+            </ipxact:wireTypeDef>
+          </ipxact:wireTypeDefs>
+        </ipxact:wire>
+      </ipxact:port>
+      <ipxact:port>
+        <ipxact:name>tx_outclock_n</ipxact:name>
+        <ipxact:wire>
+          <ipxact:direction>out</ipxact:direction>
+          <ipxact:wireTypeDefs>
+            <ipxact:wireTypeDef>
+              <ipxact:typeName>STD_LOGIC</ipxact:typeName>
+              <ipxact:viewRef>QUARTUS_SYNTH</ipxact:viewRef>
+            </ipxact:wireTypeDef>
+          </ipxact:wireTypeDefs>
+        </ipxact:wire>
+      </ipxact:port>
+    </ipxact:ports>
+  </ipxact:model>
+  <ipxact:vendorExtensions>
+    <altera:entity_info>
+      <ipxact:vendor>Intel Corporation</ipxact:vendor>
+      <ipxact:library>lvds</ipxact:library>
+      <ipxact:name>intel_lvds</ipxact:name>
+      <ipxact:version>23.1.0</ipxact:version>
+    </altera:entity_info>
+    <altera:altera_module_parameters>
+      <ipxact:parameters>
+        <ipxact:parameter parameterId="SYS_INFO_DEVICE_FAMILY" type="string">
+          <ipxact:name>SYS_INFO_DEVICE_FAMILY</ipxact:name>
+          <ipxact:displayName>PARAM_SYS_INFO_DEVICE_FAMILY_NAME</ipxact:displayName>
+          <ipxact:value>Agilex 5</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="SYS_INFO_DEVICE" type="string">
+          <ipxact:name>SYS_INFO_DEVICE</ipxact:name>
+          <ipxact:displayName>PARAM_SYS_INFO_DEVICE_NAME</ipxact:displayName>
+          <ipxact:value>A5EA008BB23BE4S</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="SYS_INFO_UNIQUE_ID" type="string">
+          <ipxact:name>SYS_INFO_UNIQUE_ID</ipxact:name>
+          <ipxact:displayName>PARAM_SYS_INFO_UNIQUE_ID_NAME</ipxact:displayName>
+          <ipxact:value>lvds_intel_lvds_0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="SYS_INFO_DEVICE_SPEEDGRADE" type="string">
+          <ipxact:name>SYS_INFO_DEVICE_SPEEDGRADE</ipxact:name>
+          <ipxact:displayName>PARAM_SYS_INFO_DEVICE_SPEEDGRADE_NAME</ipxact:displayName>
+          <ipxact:value>4</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="SYS_INFO_DEVICE_IOBANK_REVISION" type="string">
+          <ipxact:name>SYS_INFO_DEVICE_IOBANK_REVISION</ipxact:name>
+          <ipxact:displayName>PARAM_SYS_INFO_DEVICE_IOBANK_REVISION_NAME</ipxact:displayName>
+          <ipxact:value>IO96B_REVB0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="SYS_INFO_DEVICE_DIE_REVISIONS" type="string">
+          <ipxact:name>SYS_INFO_DEVICE_DIE_REVISIONS</ipxact:name>
+          <ipxact:displayName>PARAM_SYS_INFO_DEVICE_DIE_REVISIONS_NAME</ipxact:displayName>
+          <ipxact:value>MAIN_SM4_REVA</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="SYS_INFO_DEVICE_DIE_TYPES" type="string">
+          <ipxact:name>SYS_INFO_DEVICE_DIE_TYPES</ipxact:name>
+          <ipxact:displayName>PARAM_SYS_INFO_DEVICE_DIE_TYPES_NAME</ipxact:displayName>
+          <ipxact:value>MAIN_SM4</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="DUPLEX_MODE" type="string">
+          <ipxact:name>DUPLEX_MODE</ipxact:name>
+          <ipxact:displayName>RX functional mode</ipxact:displayName>
+          <ipxact:value>RX_Non-DPA</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="IO_STANDARD" type="string">
+          <ipxact:name>IO_STANDARD</ipxact:name>
+          <ipxact:displayName>I/O Standard</ipxact:displayName>
+          <ipxact:value>tds_1p3</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="USE_EXTERNAL_PLL" type="bit">
+          <ipxact:name>USE_EXTERNAL_PLL</ipxact:name>
+          <ipxact:displayName>Use external PLL</ipxact:displayName>
+          <ipxact:value>false</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="CUSTOM_PIN_BYTE_ASSIGNMENT" type="bit">
+          <ipxact:name>CUSTOM_PIN_BYTE_ASSIGNMENT</ipxact:name>
+          <ipxact:displayName>Customize Pin Selections</ipxact:displayName>
+          <ipxact:value>false</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="NUM_CHANNELS_TX" type="int">
+          <ipxact:name>NUM_CHANNELS_TX</ipxact:name>
+          <ipxact:displayName>Number of TX channels</ipxact:displayName>
+          <ipxact:value>16</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="NUM_CHANNELS_RX" type="int">
+          <ipxact:name>NUM_CHANNELS_RX</ipxact:name>
+          <ipxact:displayName>Number of RX channels</ipxact:displayName>
+          <ipxact:value>0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="J_FACTOR" type="int">
+          <ipxact:name>J_FACTOR</ipxact:name>
+          <ipxact:displayName>SERDES factor</ipxact:displayName>
+          <ipxact:value>4</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="DATA_RATE" type="real">
+          <ipxact:name>DATA_RATE</ipxact:name>
+          <ipxact:displayName>Data rate</ipxact:displayName>
+          <ipxact:value>1000.0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="INCLOCK_FREQUENCY" type="real">
+          <ipxact:name>INCLOCK_FREQUENCY</ipxact:name>
+          <ipxact:displayName>Desired inclock frequency</ipxact:displayName>
+          <ipxact:value>125.0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="ENABLE_LOOPBACK" type="bit">
+          <ipxact:name>ENABLE_LOOPBACK</ipxact:name>
+          <ipxact:displayName>PARAM_ENABLE_LOOPBACK_NAME</ipxact:displayName>
+          <ipxact:value>false</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="REDUCE_DATA_SIGNALS" type="bit">
+          <ipxact:name>REDUCE_DATA_SIGNALS</ipxact:name>
+          <ipxact:displayName>PARAM_REDUCE_DATA_SIGNALS_NAME</ipxact:displayName>
+          <ipxact:value>false</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_USE_BITSLIP" type="bit">
+          <ipxact:name>RX_USE_BITSLIP</ipxact:name>
+          <ipxact:displayName>Enable bitslip mode</ipxact:displayName>
+          <ipxact:value>false</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_INCLOCK_PHASE_SHIFT" type="int">
+          <ipxact:name>RX_INCLOCK_PHASE_SHIFT</ipxact:name>
+          <ipxact:displayName>Desired receiver inclock phase shift (degrees)</ipxact:displayName>
+          <ipxact:value>0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_RCCS_VAL" type="real">
+          <ipxact:name>RX_RCCS_VAL</ipxact:name>
+          <ipxact:displayName>RCCS (ps)</ipxact:displayName>
+          <ipxact:value>0.0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_BITSLIP_USE_RESET" type="bit">
+          <ipxact:name>RX_BITSLIP_USE_RESET</ipxact:name>
+          <ipxact:displayName>Enable rx_bitslip_reset port  </ipxact:displayName>
+          <ipxact:value>false</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_BITSLIP_ASSERT_MAX" type="bit">
+          <ipxact:name>RX_BITSLIP_ASSERT_MAX</ipxact:name>
+          <ipxact:displayName>Enable rx_bitslip_max port</ipxact:displayName>
+          <ipxact:value>false</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_DPA_USE_RESET" type="bit">
+          <ipxact:name>RX_DPA_USE_RESET</ipxact:name>
+          <ipxact:displayName>Enable rx_dpa_reset port </ipxact:displayName>
+          <ipxact:value>false</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_DPA_USE_HOLD" type="bit">
+          <ipxact:name>RX_DPA_USE_HOLD</ipxact:name>
+          <ipxact:displayName>Enable rx_dpa_hold port</ipxact:displayName>
+          <ipxact:value>false</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_FIFO_USE_RESET" type="bit">
+          <ipxact:name>RX_FIFO_USE_RESET</ipxact:name>
+          <ipxact:displayName>Enable rx_fifo_reset port</ipxact:displayName>
+          <ipxact:value>false</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_USE_OUTCLOCK" type="bit">
+          <ipxact:name>TX_USE_OUTCLOCK</ipxact:name>
+          <ipxact:displayName>Enable tx_outclock port </ipxact:displayName>
+          <ipxact:value>true</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_OUTCLOCK_DIVISION" type="int">
+          <ipxact:name>TX_OUTCLOCK_DIVISION</ipxact:name>
+          <ipxact:displayName>Tx_outclock division factor</ipxact:displayName>
+          <ipxact:value>2</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_OUTCLOCK_PHASE_SHIFT" type="int">
+          <ipxact:name>TX_OUTCLOCK_PHASE_SHIFT</ipxact:name>
+          <ipxact:displayName>Desired tx_outclock phase shift (degrees)</ipxact:displayName>
+          <ipxact:value>0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_0_BYTE_USR" type="string">
+          <ipxact:name>TX_CH_0_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX channel 0 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_0_PIN_USR" type="string">
+          <ipxact:name>TX_CH_0_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX channel 0 pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_0_BYTE_USR" type="string">
+          <ipxact:name>RX_CH_0_BYTE_USR</ipxact:name>
+          <ipxact:displayName>RX channel 0 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_0_PIN_USR" type="string">
+          <ipxact:name>RX_CH_0_PIN_USR</ipxact:name>
+          <ipxact:displayName>RX channel 0 pin</ipxact:displayName>
+          <ipxact:value>0001</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_1_BYTE_USR" type="string">
+          <ipxact:name>TX_CH_1_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX channel 1 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_1_PIN_USR" type="string">
+          <ipxact:name>TX_CH_1_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX channel 1 pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_1_BYTE_USR" type="string">
+          <ipxact:name>RX_CH_1_BYTE_USR</ipxact:name>
+          <ipxact:displayName>RX channel 1 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_1_PIN_USR" type="string">
+          <ipxact:name>RX_CH_1_PIN_USR</ipxact:name>
+          <ipxact:displayName>RX channel 1 pin</ipxact:displayName>
+          <ipxact:value>0001</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_2_BYTE_USR" type="string">
+          <ipxact:name>TX_CH_2_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX channel 2 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_2_PIN_USR" type="string">
+          <ipxact:name>TX_CH_2_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX channel 2 pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_2_BYTE_USR" type="string">
+          <ipxact:name>RX_CH_2_BYTE_USR</ipxact:name>
+          <ipxact:displayName>RX channel 2 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_2_PIN_USR" type="string">
+          <ipxact:name>RX_CH_2_PIN_USR</ipxact:name>
+          <ipxact:displayName>RX channel 2 pin</ipxact:displayName>
+          <ipxact:value>0001</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_3_BYTE_USR" type="string">
+          <ipxact:name>TX_CH_3_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX channel 3 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_3_PIN_USR" type="string">
+          <ipxact:name>TX_CH_3_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX channel 3 pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_3_BYTE_USR" type="string">
+          <ipxact:name>RX_CH_3_BYTE_USR</ipxact:name>
+          <ipxact:displayName>RX channel 3 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_3_PIN_USR" type="string">
+          <ipxact:name>RX_CH_3_PIN_USR</ipxact:name>
+          <ipxact:displayName>RX channel 3 pin</ipxact:displayName>
+          <ipxact:value>0001</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_4_BYTE_USR" type="string">
+          <ipxact:name>TX_CH_4_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX channel 4 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_4_PIN_USR" type="string">
+          <ipxact:name>TX_CH_4_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX channel 4 pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_4_BYTE_USR" type="string">
+          <ipxact:name>RX_CH_4_BYTE_USR</ipxact:name>
+          <ipxact:displayName>RX channel 4 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_4_PIN_USR" type="string">
+          <ipxact:name>RX_CH_4_PIN_USR</ipxact:name>
+          <ipxact:displayName>RX channel 4 pin</ipxact:displayName>
+          <ipxact:value>0001</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_5_BYTE_USR" type="string">
+          <ipxact:name>TX_CH_5_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX channel 5 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_5_PIN_USR" type="string">
+          <ipxact:name>TX_CH_5_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX channel 5 pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_5_BYTE_USR" type="string">
+          <ipxact:name>RX_CH_5_BYTE_USR</ipxact:name>
+          <ipxact:displayName>RX channel 5 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_5_PIN_USR" type="string">
+          <ipxact:name>RX_CH_5_PIN_USR</ipxact:name>
+          <ipxact:displayName>RX channel 5 pin</ipxact:displayName>
+          <ipxact:value>0001</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_6_BYTE_USR" type="string">
+          <ipxact:name>TX_CH_6_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX channel 6 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_6_PIN_USR" type="string">
+          <ipxact:name>TX_CH_6_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX channel 6 pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_6_BYTE_USR" type="string">
+          <ipxact:name>RX_CH_6_BYTE_USR</ipxact:name>
+          <ipxact:displayName>RX channel 6 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_6_PIN_USR" type="string">
+          <ipxact:name>RX_CH_6_PIN_USR</ipxact:name>
+          <ipxact:displayName>RX channel 6 pin</ipxact:displayName>
+          <ipxact:value>0001</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_7_BYTE_USR" type="string">
+          <ipxact:name>TX_CH_7_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX channel 7 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_7_PIN_USR" type="string">
+          <ipxact:name>TX_CH_7_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX channel 7 pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_7_BYTE_USR" type="string">
+          <ipxact:name>RX_CH_7_BYTE_USR</ipxact:name>
+          <ipxact:displayName>RX channel 7 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_7_PIN_USR" type="string">
+          <ipxact:name>RX_CH_7_PIN_USR</ipxact:name>
+          <ipxact:displayName>RX channel 7 pin</ipxact:displayName>
+          <ipxact:value>0001</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_8_BYTE_USR" type="string">
+          <ipxact:name>TX_CH_8_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX channel 8 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_8_PIN_USR" type="string">
+          <ipxact:name>TX_CH_8_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX channel 8 pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_8_BYTE_USR" type="string">
+          <ipxact:name>RX_CH_8_BYTE_USR</ipxact:name>
+          <ipxact:displayName>RX channel 8 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_8_PIN_USR" type="string">
+          <ipxact:name>RX_CH_8_PIN_USR</ipxact:name>
+          <ipxact:displayName>RX channel 8 pin</ipxact:displayName>
+          <ipxact:value>0001</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_9_BYTE_USR" type="string">
+          <ipxact:name>TX_CH_9_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX channel 9 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_9_PIN_USR" type="string">
+          <ipxact:name>TX_CH_9_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX channel 9 pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_9_BYTE_USR" type="string">
+          <ipxact:name>RX_CH_9_BYTE_USR</ipxact:name>
+          <ipxact:displayName>RX channel 9 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_9_PIN_USR" type="string">
+          <ipxact:name>RX_CH_9_PIN_USR</ipxact:name>
+          <ipxact:displayName>RX channel 9 pin</ipxact:displayName>
+          <ipxact:value>0001</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_10_BYTE_USR" type="string">
+          <ipxact:name>TX_CH_10_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX channel 10 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_10_PIN_USR" type="string">
+          <ipxact:name>TX_CH_10_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX channel 10 pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_10_BYTE_USR" type="string">
+          <ipxact:name>RX_CH_10_BYTE_USR</ipxact:name>
+          <ipxact:displayName>RX channel 10 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_10_PIN_USR" type="string">
+          <ipxact:name>RX_CH_10_PIN_USR</ipxact:name>
+          <ipxact:displayName>RX channel 10 pin</ipxact:displayName>
+          <ipxact:value>0001</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_11_BYTE_USR" type="string">
+          <ipxact:name>TX_CH_11_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX channel 11 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_11_PIN_USR" type="string">
+          <ipxact:name>TX_CH_11_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX channel 11 pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_11_BYTE_USR" type="string">
+          <ipxact:name>RX_CH_11_BYTE_USR</ipxact:name>
+          <ipxact:displayName>RX channel 11 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_11_PIN_USR" type="string">
+          <ipxact:name>RX_CH_11_PIN_USR</ipxact:name>
+          <ipxact:displayName>RX channel 11 pin</ipxact:displayName>
+          <ipxact:value>0001</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_12_BYTE_USR" type="string">
+          <ipxact:name>TX_CH_12_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX channel 12 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_12_PIN_USR" type="string">
+          <ipxact:name>TX_CH_12_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX channel 12 pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_12_BYTE_USR" type="string">
+          <ipxact:name>RX_CH_12_BYTE_USR</ipxact:name>
+          <ipxact:displayName>RX channel 12 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_12_PIN_USR" type="string">
+          <ipxact:name>RX_CH_12_PIN_USR</ipxact:name>
+          <ipxact:displayName>RX channel 12 pin</ipxact:displayName>
+          <ipxact:value>0001</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_13_BYTE_USR" type="string">
+          <ipxact:name>TX_CH_13_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX channel 13 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_13_PIN_USR" type="string">
+          <ipxact:name>TX_CH_13_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX channel 13 pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_13_BYTE_USR" type="string">
+          <ipxact:name>RX_CH_13_BYTE_USR</ipxact:name>
+          <ipxact:displayName>RX channel 13 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_13_PIN_USR" type="string">
+          <ipxact:name>RX_CH_13_PIN_USR</ipxact:name>
+          <ipxact:displayName>RX channel 13 pin</ipxact:displayName>
+          <ipxact:value>0001</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_14_BYTE_USR" type="string">
+          <ipxact:name>TX_CH_14_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX channel 14 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_14_PIN_USR" type="string">
+          <ipxact:name>TX_CH_14_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX channel 14 pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_14_BYTE_USR" type="string">
+          <ipxact:name>RX_CH_14_BYTE_USR</ipxact:name>
+          <ipxact:displayName>RX channel 14 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_14_PIN_USR" type="string">
+          <ipxact:name>RX_CH_14_PIN_USR</ipxact:name>
+          <ipxact:displayName>RX channel 14 pin</ipxact:displayName>
+          <ipxact:value>0001</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_15_BYTE_USR" type="string">
+          <ipxact:name>TX_CH_15_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX channel 15 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_15_PIN_USR" type="string">
+          <ipxact:name>TX_CH_15_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX channel 15 pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_15_BYTE_USR" type="string">
+          <ipxact:name>RX_CH_15_BYTE_USR</ipxact:name>
+          <ipxact:displayName>RX channel 15 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_15_PIN_USR" type="string">
+          <ipxact:name>RX_CH_15_PIN_USR</ipxact:name>
+          <ipxact:displayName>RX channel 15 pin</ipxact:displayName>
+          <ipxact:value>0001</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_16_BYTE_USR" type="string">
+          <ipxact:name>TX_CH_16_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX channel 16 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_16_PIN_USR" type="string">
+          <ipxact:name>TX_CH_16_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX channel 16 pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_16_BYTE_USR" type="string">
+          <ipxact:name>RX_CH_16_BYTE_USR</ipxact:name>
+          <ipxact:displayName>RX channel 16 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_16_PIN_USR" type="string">
+          <ipxact:name>RX_CH_16_PIN_USR</ipxact:name>
+          <ipxact:displayName>RX channel 16 pin</ipxact:displayName>
+          <ipxact:value>0001</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_17_BYTE_USR" type="string">
+          <ipxact:name>TX_CH_17_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX channel 17 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_17_PIN_USR" type="string">
+          <ipxact:name>TX_CH_17_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX channel 17 pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_17_BYTE_USR" type="string">
+          <ipxact:name>RX_CH_17_BYTE_USR</ipxact:name>
+          <ipxact:displayName>RX channel 17 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_17_PIN_USR" type="string">
+          <ipxact:name>RX_CH_17_PIN_USR</ipxact:name>
+          <ipxact:displayName>RX channel 17 pin</ipxact:displayName>
+          <ipxact:value>0001</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_18_BYTE_USR" type="string">
+          <ipxact:name>TX_CH_18_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX channel 18 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_18_PIN_USR" type="string">
+          <ipxact:name>TX_CH_18_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX channel 18 pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_18_BYTE_USR" type="string">
+          <ipxact:name>RX_CH_18_BYTE_USR</ipxact:name>
+          <ipxact:displayName>RX channel 18 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_18_PIN_USR" type="string">
+          <ipxact:name>RX_CH_18_PIN_USR</ipxact:name>
+          <ipxact:displayName>RX channel 18 pin</ipxact:displayName>
+          <ipxact:value>0001</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_19_BYTE_USR" type="string">
+          <ipxact:name>TX_CH_19_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX channel 19 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_19_PIN_USR" type="string">
+          <ipxact:name>TX_CH_19_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX channel 19 pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_19_BYTE_USR" type="string">
+          <ipxact:name>RX_CH_19_BYTE_USR</ipxact:name>
+          <ipxact:displayName>RX channel 19 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_19_PIN_USR" type="string">
+          <ipxact:name>RX_CH_19_PIN_USR</ipxact:name>
+          <ipxact:displayName>RX channel 19 pin</ipxact:displayName>
+          <ipxact:value>0001</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_20_BYTE_USR" type="string">
+          <ipxact:name>TX_CH_20_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX channel 20 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_20_PIN_USR" type="string">
+          <ipxact:name>TX_CH_20_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX channel 20 pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_20_BYTE_USR" type="string">
+          <ipxact:name>RX_CH_20_BYTE_USR</ipxact:name>
+          <ipxact:displayName>RX channel 20 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_20_PIN_USR" type="string">
+          <ipxact:name>RX_CH_20_PIN_USR</ipxact:name>
+          <ipxact:displayName>RX channel 20 pin</ipxact:displayName>
+          <ipxact:value>0001</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_21_BYTE_USR" type="string">
+          <ipxact:name>TX_CH_21_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX channel 21 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_21_PIN_USR" type="string">
+          <ipxact:name>TX_CH_21_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX channel 21 pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_21_BYTE_USR" type="string">
+          <ipxact:name>RX_CH_21_BYTE_USR</ipxact:name>
+          <ipxact:displayName>RX channel 21 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_21_PIN_USR" type="string">
+          <ipxact:name>RX_CH_21_PIN_USR</ipxact:name>
+          <ipxact:displayName>RX channel 21 pin</ipxact:displayName>
+          <ipxact:value>0001</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_22_BYTE_USR" type="string">
+          <ipxact:name>TX_CH_22_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX channel 22 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_22_PIN_USR" type="string">
+          <ipxact:name>TX_CH_22_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX channel 22 pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_22_BYTE_USR" type="string">
+          <ipxact:name>RX_CH_22_BYTE_USR</ipxact:name>
+          <ipxact:displayName>RX channel 22 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_22_PIN_USR" type="string">
+          <ipxact:name>RX_CH_22_PIN_USR</ipxact:name>
+          <ipxact:displayName>RX channel 22 pin</ipxact:displayName>
+          <ipxact:value>0001</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_23_BYTE_USR" type="string">
+          <ipxact:name>TX_CH_23_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX channel 23 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_23_PIN_USR" type="string">
+          <ipxact:name>TX_CH_23_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX channel 23 pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_23_BYTE_USR" type="string">
+          <ipxact:name>RX_CH_23_BYTE_USR</ipxact:name>
+          <ipxact:displayName>RX channel 23 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_23_PIN_USR" type="string">
+          <ipxact:name>RX_CH_23_PIN_USR</ipxact:name>
+          <ipxact:displayName>RX channel 23 pin</ipxact:displayName>
+          <ipxact:value>0001</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_24_BYTE_USR" type="string">
+          <ipxact:name>TX_CH_24_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX channel 24 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_24_PIN_USR" type="string">
+          <ipxact:name>TX_CH_24_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX channel 24 pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_24_BYTE_USR" type="string">
+          <ipxact:name>RX_CH_24_BYTE_USR</ipxact:name>
+          <ipxact:displayName>RX channel 24 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_24_PIN_USR" type="string">
+          <ipxact:name>RX_CH_24_PIN_USR</ipxact:name>
+          <ipxact:displayName>RX channel 24 pin</ipxact:displayName>
+          <ipxact:value>0001</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_25_BYTE_USR" type="string">
+          <ipxact:name>TX_CH_25_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX channel 25 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_25_PIN_USR" type="string">
+          <ipxact:name>TX_CH_25_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX channel 25 pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_25_BYTE_USR" type="string">
+          <ipxact:name>RX_CH_25_BYTE_USR</ipxact:name>
+          <ipxact:displayName>RX channel 25 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_25_PIN_USR" type="string">
+          <ipxact:name>RX_CH_25_PIN_USR</ipxact:name>
+          <ipxact:displayName>RX channel 25 pin</ipxact:displayName>
+          <ipxact:value>0001</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_26_BYTE_USR" type="string">
+          <ipxact:name>TX_CH_26_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX channel 26 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_26_PIN_USR" type="string">
+          <ipxact:name>TX_CH_26_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX channel 26 pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_26_BYTE_USR" type="string">
+          <ipxact:name>RX_CH_26_BYTE_USR</ipxact:name>
+          <ipxact:displayName>RX channel 26 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_26_PIN_USR" type="string">
+          <ipxact:name>RX_CH_26_PIN_USR</ipxact:name>
+          <ipxact:displayName>RX channel 26 pin</ipxact:displayName>
+          <ipxact:value>0001</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_27_BYTE_USR" type="string">
+          <ipxact:name>TX_CH_27_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX channel 27 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_27_PIN_USR" type="string">
+          <ipxact:name>TX_CH_27_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX channel 27 pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_27_BYTE_USR" type="string">
+          <ipxact:name>RX_CH_27_BYTE_USR</ipxact:name>
+          <ipxact:displayName>RX channel 27 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_27_PIN_USR" type="string">
+          <ipxact:name>RX_CH_27_PIN_USR</ipxact:name>
+          <ipxact:displayName>RX channel 27 pin</ipxact:displayName>
+          <ipxact:value>0001</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_28_BYTE_USR" type="string">
+          <ipxact:name>TX_CH_28_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX channel 28 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_28_PIN_USR" type="string">
+          <ipxact:name>TX_CH_28_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX channel 28 pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_28_BYTE_USR" type="string">
+          <ipxact:name>RX_CH_28_BYTE_USR</ipxact:name>
+          <ipxact:displayName>RX channel 28 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_28_PIN_USR" type="string">
+          <ipxact:name>RX_CH_28_PIN_USR</ipxact:name>
+          <ipxact:displayName>RX channel 28 pin</ipxact:displayName>
+          <ipxact:value>0001</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_29_BYTE_USR" type="string">
+          <ipxact:name>TX_CH_29_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX channel 29 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_29_PIN_USR" type="string">
+          <ipxact:name>TX_CH_29_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX channel 29 pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_29_BYTE_USR" type="string">
+          <ipxact:name>RX_CH_29_BYTE_USR</ipxact:name>
+          <ipxact:displayName>RX channel 29 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_29_PIN_USR" type="string">
+          <ipxact:name>RX_CH_29_PIN_USR</ipxact:name>
+          <ipxact:displayName>RX channel 29 pin</ipxact:displayName>
+          <ipxact:value>0001</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_30_BYTE_USR" type="string">
+          <ipxact:name>TX_CH_30_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX channel 30 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_30_PIN_USR" type="string">
+          <ipxact:name>TX_CH_30_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX channel 30 pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_30_BYTE_USR" type="string">
+          <ipxact:name>RX_CH_30_BYTE_USR</ipxact:name>
+          <ipxact:displayName>RX channel 30 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_30_PIN_USR" type="string">
+          <ipxact:name>RX_CH_30_PIN_USR</ipxact:name>
+          <ipxact:displayName>RX channel 30 pin</ipxact:displayName>
+          <ipxact:value>0001</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_31_BYTE_USR" type="string">
+          <ipxact:name>TX_CH_31_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX channel 31 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_31_PIN_USR" type="string">
+          <ipxact:name>TX_CH_31_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX channel 31 pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_31_BYTE_USR" type="string">
+          <ipxact:name>RX_CH_31_BYTE_USR</ipxact:name>
+          <ipxact:displayName>RX channel 31 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_31_PIN_USR" type="string">
+          <ipxact:name>RX_CH_31_PIN_USR</ipxact:name>
+          <ipxact:displayName>RX channel 31 pin</ipxact:displayName>
+          <ipxact:value>0001</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_32_BYTE_USR" type="string">
+          <ipxact:name>TX_CH_32_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX channel 32 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_32_PIN_USR" type="string">
+          <ipxact:name>TX_CH_32_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX channel 32 pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_32_BYTE_USR" type="string">
+          <ipxact:name>RX_CH_32_BYTE_USR</ipxact:name>
+          <ipxact:displayName>RX channel 32 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_32_PIN_USR" type="string">
+          <ipxact:name>RX_CH_32_PIN_USR</ipxact:name>
+          <ipxact:displayName>RX channel 32 pin</ipxact:displayName>
+          <ipxact:value>0001</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_33_BYTE_USR" type="string">
+          <ipxact:name>TX_CH_33_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX channel 33 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_33_PIN_USR" type="string">
+          <ipxact:name>TX_CH_33_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX channel 33 pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_33_BYTE_USR" type="string">
+          <ipxact:name>RX_CH_33_BYTE_USR</ipxact:name>
+          <ipxact:displayName>RX channel 33 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_33_PIN_USR" type="string">
+          <ipxact:name>RX_CH_33_PIN_USR</ipxact:name>
+          <ipxact:displayName>RX channel 33 pin</ipxact:displayName>
+          <ipxact:value>0001</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_34_BYTE_USR" type="string">
+          <ipxact:name>TX_CH_34_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX channel 34 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_34_PIN_USR" type="string">
+          <ipxact:name>TX_CH_34_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX channel 34 pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_34_BYTE_USR" type="string">
+          <ipxact:name>RX_CH_34_BYTE_USR</ipxact:name>
+          <ipxact:displayName>RX channel 34 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_34_PIN_USR" type="string">
+          <ipxact:name>RX_CH_34_PIN_USR</ipxact:name>
+          <ipxact:displayName>RX channel 34 pin</ipxact:displayName>
+          <ipxact:value>0001</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_35_BYTE_USR" type="string">
+          <ipxact:name>TX_CH_35_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX channel 35 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_35_PIN_USR" type="string">
+          <ipxact:name>TX_CH_35_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX channel 35 pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_35_BYTE_USR" type="string">
+          <ipxact:name>RX_CH_35_BYTE_USR</ipxact:name>
+          <ipxact:displayName>RX channel 35 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_35_PIN_USR" type="string">
+          <ipxact:name>RX_CH_35_PIN_USR</ipxact:name>
+          <ipxact:displayName>RX channel 35 pin</ipxact:displayName>
+          <ipxact:value>0001</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_36_BYTE_USR" type="string">
+          <ipxact:name>TX_CH_36_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX channel 36 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_36_PIN_USR" type="string">
+          <ipxact:name>TX_CH_36_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX channel 36 pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_36_BYTE_USR" type="string">
+          <ipxact:name>RX_CH_36_BYTE_USR</ipxact:name>
+          <ipxact:displayName>RX channel 36 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_36_PIN_USR" type="string">
+          <ipxact:name>RX_CH_36_PIN_USR</ipxact:name>
+          <ipxact:displayName>RX channel 36 pin</ipxact:displayName>
+          <ipxact:value>0001</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_37_BYTE_USR" type="string">
+          <ipxact:name>TX_CH_37_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX channel 37 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_37_PIN_USR" type="string">
+          <ipxact:name>TX_CH_37_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX channel 37 pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_37_BYTE_USR" type="string">
+          <ipxact:name>RX_CH_37_BYTE_USR</ipxact:name>
+          <ipxact:displayName>RX channel 37 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_37_PIN_USR" type="string">
+          <ipxact:name>RX_CH_37_PIN_USR</ipxact:name>
+          <ipxact:displayName>RX channel 37 pin</ipxact:displayName>
+          <ipxact:value>0001</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_38_BYTE_USR" type="string">
+          <ipxact:name>TX_CH_38_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX channel 38 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_38_PIN_USR" type="string">
+          <ipxact:name>TX_CH_38_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX channel 38 pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_38_BYTE_USR" type="string">
+          <ipxact:name>RX_CH_38_BYTE_USR</ipxact:name>
+          <ipxact:displayName>RX channel 38 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_38_PIN_USR" type="string">
+          <ipxact:name>RX_CH_38_PIN_USR</ipxact:name>
+          <ipxact:displayName>RX channel 38 pin</ipxact:displayName>
+          <ipxact:value>0001</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_39_BYTE_USR" type="string">
+          <ipxact:name>TX_CH_39_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX channel 39 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_39_PIN_USR" type="string">
+          <ipxact:name>TX_CH_39_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX channel 39 pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_39_BYTE_USR" type="string">
+          <ipxact:name>RX_CH_39_BYTE_USR</ipxact:name>
+          <ipxact:displayName>RX channel 39 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_39_PIN_USR" type="string">
+          <ipxact:name>RX_CH_39_PIN_USR</ipxact:name>
+          <ipxact:displayName>RX channel 39 pin</ipxact:displayName>
+          <ipxact:value>0001</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_40_BYTE_USR" type="string">
+          <ipxact:name>TX_CH_40_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX channel 40 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_40_PIN_USR" type="string">
+          <ipxact:name>TX_CH_40_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX channel 40 pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_40_BYTE_USR" type="string">
+          <ipxact:name>RX_CH_40_BYTE_USR</ipxact:name>
+          <ipxact:displayName>RX channel 40 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_40_PIN_USR" type="string">
+          <ipxact:name>RX_CH_40_PIN_USR</ipxact:name>
+          <ipxact:displayName>RX channel 40 pin</ipxact:displayName>
+          <ipxact:value>0001</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_41_BYTE_USR" type="string">
+          <ipxact:name>TX_CH_41_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX channel 41 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_41_PIN_USR" type="string">
+          <ipxact:name>TX_CH_41_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX channel 41 pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_41_BYTE_USR" type="string">
+          <ipxact:name>RX_CH_41_BYTE_USR</ipxact:name>
+          <ipxact:displayName>RX channel 41 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_41_PIN_USR" type="string">
+          <ipxact:name>RX_CH_41_PIN_USR</ipxact:name>
+          <ipxact:displayName>RX channel 41 pin</ipxact:displayName>
+          <ipxact:value>0001</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_42_BYTE_USR" type="string">
+          <ipxact:name>TX_CH_42_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX channel 42 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_42_PIN_USR" type="string">
+          <ipxact:name>TX_CH_42_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX channel 42 pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_42_BYTE_USR" type="string">
+          <ipxact:name>RX_CH_42_BYTE_USR</ipxact:name>
+          <ipxact:displayName>RX channel 42 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_42_PIN_USR" type="string">
+          <ipxact:name>RX_CH_42_PIN_USR</ipxact:name>
+          <ipxact:displayName>RX channel 42 pin</ipxact:displayName>
+          <ipxact:value>0001</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_43_BYTE_USR" type="string">
+          <ipxact:name>TX_CH_43_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX channel 43 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_43_PIN_USR" type="string">
+          <ipxact:name>TX_CH_43_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX channel 43 pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_43_BYTE_USR" type="string">
+          <ipxact:name>RX_CH_43_BYTE_USR</ipxact:name>
+          <ipxact:displayName>RX channel 43 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_43_PIN_USR" type="string">
+          <ipxact:name>RX_CH_43_PIN_USR</ipxact:name>
+          <ipxact:displayName>RX channel 43 pin</ipxact:displayName>
+          <ipxact:value>0001</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_44_BYTE_USR" type="string">
+          <ipxact:name>TX_CH_44_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX channel 44 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_44_PIN_USR" type="string">
+          <ipxact:name>TX_CH_44_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX channel 44 pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_44_BYTE_USR" type="string">
+          <ipxact:name>RX_CH_44_BYTE_USR</ipxact:name>
+          <ipxact:displayName>RX channel 44 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_44_PIN_USR" type="string">
+          <ipxact:name>RX_CH_44_PIN_USR</ipxact:name>
+          <ipxact:displayName>RX channel 44 pin</ipxact:displayName>
+          <ipxact:value>0001</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_45_BYTE_USR" type="string">
+          <ipxact:name>TX_CH_45_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX channel 45 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_45_PIN_USR" type="string">
+          <ipxact:name>TX_CH_45_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX channel 45 pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_45_BYTE_USR" type="string">
+          <ipxact:name>RX_CH_45_BYTE_USR</ipxact:name>
+          <ipxact:displayName>RX channel 45 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_45_PIN_USR" type="string">
+          <ipxact:name>RX_CH_45_PIN_USR</ipxact:name>
+          <ipxact:displayName>RX channel 45 pin</ipxact:displayName>
+          <ipxact:value>0001</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_46_BYTE_USR" type="string">
+          <ipxact:name>TX_CH_46_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX channel 46 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_46_PIN_USR" type="string">
+          <ipxact:name>TX_CH_46_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX channel 46 pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_46_BYTE_USR" type="string">
+          <ipxact:name>RX_CH_46_BYTE_USR</ipxact:name>
+          <ipxact:displayName>RX channel 46 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_46_PIN_USR" type="string">
+          <ipxact:name>RX_CH_46_PIN_USR</ipxact:name>
+          <ipxact:displayName>RX channel 46 pin</ipxact:displayName>
+          <ipxact:value>0001</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_47_BYTE_USR" type="string">
+          <ipxact:name>TX_CH_47_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX channel 47 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_CH_47_PIN_USR" type="string">
+          <ipxact:name>TX_CH_47_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX channel 47 pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_47_BYTE_USR" type="string">
+          <ipxact:name>RX_CH_47_BYTE_USR</ipxact:name>
+          <ipxact:displayName>RX channel 47 byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="RX_CH_47_PIN_USR" type="string">
+          <ipxact:name>RX_CH_47_PIN_USR</ipxact:name>
+          <ipxact:displayName>RX channel 47 pin</ipxact:displayName>
+          <ipxact:value>0001</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_OUTCLOCK_BYTE_USR" type="string">
+          <ipxact:name>TX_OUTCLOCK_BYTE_USR</ipxact:name>
+          <ipxact:displayName>TX outclock channel byte</ipxact:displayName>
+          <ipxact:value>00</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="TX_OUTCLOCK_PIN_USR" type="string">
+          <ipxact:name>TX_OUTCLOCK_PIN_USR</ipxact:name>
+          <ipxact:displayName>TX outclock channel pin</ipxact:displayName>
+          <ipxact:value>0203</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="gui_enable_advanced_mode" type="int">
+          <ipxact:name>gui_enable_advanced_mode</ipxact:name>
+          <ipxact:displayName>Specify additional output clocks based on existing PLL</ipxact:displayName>
+          <ipxact:value>0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="gui_number_of_pll_output_clocks" type="string">
+          <ipxact:name>gui_number_of_pll_output_clocks</ipxact:name>
+          <ipxact:displayName>Number of Additional Clocks</ipxact:displayName>
+          <ipxact:value>0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="gui_outclk_phase_shift_unit_0" type="string">
+          <ipxact:name>gui_outclk_phase_shift_unit_0</ipxact:name>
+          <ipxact:displayName>Phase shift units</ipxact:displayName>
+          <ipxact:value>0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="gui_outclk_phase_shift_unit_1" type="string">
+          <ipxact:name>gui_outclk_phase_shift_unit_1</ipxact:name>
+          <ipxact:displayName>Phase shift units</ipxact:displayName>
+          <ipxact:value>0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="gui_outclk_phase_shift_unit_2" type="string">
+          <ipxact:name>gui_outclk_phase_shift_unit_2</ipxact:name>
+          <ipxact:displayName>Phase shift units</ipxact:displayName>
+          <ipxact:value>0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="gui_outclk_phase_shift_unit_3" type="string">
+          <ipxact:name>gui_outclk_phase_shift_unit_3</ipxact:name>
+          <ipxact:displayName>Phase shift units</ipxact:displayName>
+          <ipxact:value>0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="gui_outclk_phase_shift_unit_4" type="string">
+          <ipxact:name>gui_outclk_phase_shift_unit_4</ipxact:name>
+          <ipxact:displayName>Phase shift units</ipxact:displayName>
+          <ipxact:value>0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="gui_desired_outclk_frequency_5" type="real">
+          <ipxact:name>gui_desired_outclk_frequency_5</ipxact:name>
+          <ipxact:displayName>Desired frequency</ipxact:displayName>
+          <ipxact:value>100.0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="gui_actual_outclk_frequency_5" type="string">
+          <ipxact:name>gui_actual_outclk_frequency_5</ipxact:name>
+          <ipxact:displayName>Actual frequency</ipxact:displayName>
+          <ipxact:value>100.0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="gui_outclk_phase_shift_unit_5" type="string">
+          <ipxact:name>gui_outclk_phase_shift_unit_5</ipxact:name>
+          <ipxact:displayName>Phase shift units</ipxact:displayName>
+          <ipxact:value>0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="gui_outclk_desired_phase_shift_5" type="real">
+          <ipxact:name>gui_outclk_desired_phase_shift_5</ipxact:name>
+          <ipxact:displayName>Phase shift</ipxact:displayName>
+          <ipxact:value>0.0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="gui_outclk_actual_phase_shift_ps_5" type="string">
+          <ipxact:name>gui_outclk_actual_phase_shift_ps_5</ipxact:name>
+          <ipxact:displayName>Actual phase shift</ipxact:displayName>
+          <ipxact:value>0.0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="gui_outclk_actual_phase_shift_deg_5" type="string">
+          <ipxact:name>gui_outclk_actual_phase_shift_deg_5</ipxact:name>
+          <ipxact:displayName>Actual phase shift</ipxact:displayName>
+          <ipxact:value>0.0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="gui_desired_outclk_duty_cycle_5" type="real">
+          <ipxact:name>gui_desired_outclk_duty_cycle_5</ipxact:name>
+          <ipxact:displayName>Desired duty cycle</ipxact:displayName>
+          <ipxact:value>50.0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="gui_actual_outclk_duty_cycle_5" type="string">
+          <ipxact:name>gui_actual_outclk_duty_cycle_5</ipxact:name>
+          <ipxact:displayName>Actual duty cycle</ipxact:displayName>
+          <ipxact:value>50.0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="gui_desired_outclk_frequency_6" type="real">
+          <ipxact:name>gui_desired_outclk_frequency_6</ipxact:name>
+          <ipxact:displayName>Desired frequency</ipxact:displayName>
+          <ipxact:value>100.0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="gui_actual_outclk_frequency_6" type="string">
+          <ipxact:name>gui_actual_outclk_frequency_6</ipxact:name>
+          <ipxact:displayName>Actual frequency</ipxact:displayName>
+          <ipxact:value>100.0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="gui_outclk_phase_shift_unit_6" type="string">
+          <ipxact:name>gui_outclk_phase_shift_unit_6</ipxact:name>
+          <ipxact:displayName>Phase shift units</ipxact:displayName>
+          <ipxact:value>0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="gui_outclk_desired_phase_shift_6" type="real">
+          <ipxact:name>gui_outclk_desired_phase_shift_6</ipxact:name>
+          <ipxact:displayName>Phase shift</ipxact:displayName>
+          <ipxact:value>0.0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="gui_outclk_actual_phase_shift_ps_6" type="string">
+          <ipxact:name>gui_outclk_actual_phase_shift_ps_6</ipxact:name>
+          <ipxact:displayName>Actual phase shift</ipxact:displayName>
+          <ipxact:value>0.0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="gui_outclk_actual_phase_shift_deg_6" type="string">
+          <ipxact:name>gui_outclk_actual_phase_shift_deg_6</ipxact:name>
+          <ipxact:displayName>Actual phase shift</ipxact:displayName>
+          <ipxact:value>0.0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="gui_desired_outclk_duty_cycle_6" type="real">
+          <ipxact:name>gui_desired_outclk_duty_cycle_6</ipxact:name>
+          <ipxact:displayName>Desired duty cycle</ipxact:displayName>
+          <ipxact:value>50.0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="gui_actual_outclk_duty_cycle_6" type="string">
+          <ipxact:name>gui_actual_outclk_duty_cycle_6</ipxact:name>
+          <ipxact:displayName>Actual duty cycle</ipxact:displayName>
+          <ipxact:value>50.0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="gui_desired_outclk_frequency_7" type="real">
+          <ipxact:name>gui_desired_outclk_frequency_7</ipxact:name>
+          <ipxact:displayName>Desired frequency</ipxact:displayName>
+          <ipxact:value>100.0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="gui_actual_outclk_frequency_7" type="string">
+          <ipxact:name>gui_actual_outclk_frequency_7</ipxact:name>
+          <ipxact:displayName>Actual frequency</ipxact:displayName>
+          <ipxact:value>100.0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="gui_outclk_phase_shift_unit_7" type="string">
+          <ipxact:name>gui_outclk_phase_shift_unit_7</ipxact:name>
+          <ipxact:displayName>Phase shift units</ipxact:displayName>
+          <ipxact:value>0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="gui_outclk_desired_phase_shift_7" type="real">
+          <ipxact:name>gui_outclk_desired_phase_shift_7</ipxact:name>
+          <ipxact:displayName>Phase shift</ipxact:displayName>
+          <ipxact:value>0.0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="gui_outclk_actual_phase_shift_ps_7" type="string">
+          <ipxact:name>gui_outclk_actual_phase_shift_ps_7</ipxact:name>
+          <ipxact:displayName>Actual phase shift</ipxact:displayName>
+          <ipxact:value>0.0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="gui_outclk_actual_phase_shift_deg_7" type="string">
+          <ipxact:name>gui_outclk_actual_phase_shift_deg_7</ipxact:name>
+          <ipxact:displayName>Actual phase shift</ipxact:displayName>
+          <ipxact:value>0.0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="gui_desired_outclk_duty_cycle_7" type="real">
+          <ipxact:name>gui_desired_outclk_duty_cycle_7</ipxact:name>
+          <ipxact:displayName>Desired duty cycle</ipxact:displayName>
+          <ipxact:value>50.0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="gui_actual_outclk_duty_cycle_7" type="string">
+          <ipxact:name>gui_actual_outclk_duty_cycle_7</ipxact:name>
+          <ipxact:displayName>Actual duty cycle</ipxact:displayName>
+          <ipxact:value>50.0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="gui_desired_outclk_frequency_8" type="real">
+          <ipxact:name>gui_desired_outclk_frequency_8</ipxact:name>
+          <ipxact:displayName>Desired frequency</ipxact:displayName>
+          <ipxact:value>100.0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="gui_actual_outclk_frequency_8" type="string">
+          <ipxact:name>gui_actual_outclk_frequency_8</ipxact:name>
+          <ipxact:displayName>Actual frequency</ipxact:displayName>
+          <ipxact:value>100.0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="gui_outclk_phase_shift_unit_8" type="string">
+          <ipxact:name>gui_outclk_phase_shift_unit_8</ipxact:name>
+          <ipxact:displayName>Phase shift units</ipxact:displayName>
+          <ipxact:value>0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="gui_outclk_desired_phase_shift_8" type="real">
+          <ipxact:name>gui_outclk_desired_phase_shift_8</ipxact:name>
+          <ipxact:displayName>Phase shift</ipxact:displayName>
+          <ipxact:value>0.0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="gui_outclk_actual_phase_shift_ps_8" type="string">
+          <ipxact:name>gui_outclk_actual_phase_shift_ps_8</ipxact:name>
+          <ipxact:displayName>Actual phase shift</ipxact:displayName>
+          <ipxact:value>0.0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="gui_outclk_actual_phase_shift_deg_8" type="string">
+          <ipxact:name>gui_outclk_actual_phase_shift_deg_8</ipxact:name>
+          <ipxact:displayName>Actual phase shift</ipxact:displayName>
+          <ipxact:value>0.0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="gui_desired_outclk_duty_cycle_8" type="real">
+          <ipxact:name>gui_desired_outclk_duty_cycle_8</ipxact:name>
+          <ipxact:displayName>Desired duty cycle</ipxact:displayName>
+          <ipxact:value>50.0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="gui_actual_outclk_duty_cycle_8" type="string">
+          <ipxact:name>gui_actual_outclk_duty_cycle_8</ipxact:name>
+          <ipxact:displayName>Actual duty cycle</ipxact:displayName>
+          <ipxact:value>50.0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="AUTO_BOARD" type="string">
+          <ipxact:name>AUTO_BOARD</ipxact:name>
+          <ipxact:displayName>Auto BOARD</ipxact:displayName>
+          <ipxact:value>default</ipxact:value>
+        </ipxact:parameter>
+      </ipxact:parameters>
+    </altera:altera_module_parameters>
+    <altera:altera_system_parameters>
+      <ipxact:parameters>
+        <ipxact:parameter parameterId="board" type="string">
+          <ipxact:name>board</ipxact:name>
+          <ipxact:displayName>Board</ipxact:displayName>
+          <ipxact:value>default</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="device" type="string">
+          <ipxact:name>device</ipxact:name>
+          <ipxact:displayName>Device</ipxact:displayName>
+          <ipxact:value>A5EA008BB23BE4S</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="deviceFamily" type="string">
+          <ipxact:name>deviceFamily</ipxact:name>
+          <ipxact:displayName>Device family</ipxact:displayName>
+          <ipxact:value>Agilex 5</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="deviceSpeedGrade" type="string">
+          <ipxact:name>deviceSpeedGrade</ipxact:name>
+          <ipxact:displayName>Device Speed Grade</ipxact:displayName>
+          <ipxact:value>4</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="generationId" type="int">
+          <ipxact:name>generationId</ipxact:name>
+          <ipxact:displayName>Generation Id</ipxact:displayName>
+          <ipxact:value>0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="bonusData" type="string">
+          <ipxact:name>bonusData</ipxact:name>
+          <ipxact:displayName>bonusData</ipxact:displayName>
+          <ipxact:value>bonusData 
+{
+   element intel_lvds_0
+   {
+      datum _sortIndex
+      {
+         value = "0";
+         type = "int";
+      }
+   }
+}
+</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="hideFromIPCatalog" type="bit">
+          <ipxact:name>hideFromIPCatalog</ipxact:name>
+          <ipxact:displayName>Hide from IP Catalog</ipxact:displayName>
+          <ipxact:value>true</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="lockedInterfaceDefinition" type="string">
+          <ipxact:name>lockedInterfaceDefinition</ipxact:name>
+          <ipxact:displayName>lockedInterfaceDefinition</ipxact:displayName>
+          <ipxact:value></ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="systemInfos" type="string">
+          <ipxact:name>systemInfos</ipxact:name>
+          <ipxact:displayName>systemInfos</ipxact:displayName>
+          <ipxact:value>&lt;systemInfosDefinition&gt;
+    &lt;connPtSystemInfos/&gt;
+&lt;/systemInfosDefinition&gt;</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="dflBitArray" type="string">
+          <ipxact:name>dflBitArray</ipxact:name>
+          <ipxact:displayName>dflBitArray</ipxact:displayName>
+          <ipxact:value></ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="cpuInfo" type="string">
+          <ipxact:name>cpuInfo</ipxact:name>
+          <ipxact:displayName>cpuInfo</ipxact:displayName>
+          <ipxact:value></ipxact:value>
+        </ipxact:parameter>
+      </ipxact:parameters>
+    </altera:altera_system_parameters>
+    <altera:altera_interface_boundary>
+      <altera:interface_mapping altera:name="coreclock" altera:internal="intel_lvds_0.coreclock" altera:type="conduit" altera:dir="end">
+        <altera:port_mapping altera:name="coreclock" altera:internal="coreclock"></altera:port_mapping>
+      </altera:interface_mapping>
+      <altera:interface_mapping altera:name="inclock" altera:internal="intel_lvds_0.inclock" altera:type="conduit" altera:dir="end">
+        <altera:port_mapping altera:name="inclock" altera:internal="inclock"></altera:port_mapping>
+      </altera:interface_mapping>
+      <altera:interface_mapping altera:name="pll_areset" altera:internal="intel_lvds_0.pll_areset" altera:type="conduit" altera:dir="end">
+        <altera:port_mapping altera:name="pll_areset" altera:internal="pll_areset"></altera:port_mapping>
+      </altera:interface_mapping>
+      <altera:interface_mapping altera:name="pll_locked" altera:internal="intel_lvds_0.pll_locked" altera:type="conduit" altera:dir="end">
+        <altera:port_mapping altera:name="pll_locked" altera:internal="pll_locked"></altera:port_mapping>
+      </altera:interface_mapping>
+      <altera:interface_mapping altera:name="rx_in_n" altera:internal="intel_lvds_0.rx_in_n"></altera:interface_mapping>
+      <altera:interface_mapping altera:name="rx_in_p" altera:internal="intel_lvds_0.rx_in_p"></altera:interface_mapping>
+      <altera:interface_mapping altera:name="rx_out" altera:internal="intel_lvds_0.rx_out"></altera:interface_mapping>
+      <altera:interface_mapping altera:name="tx_in" altera:internal="intel_lvds_0.tx_in" altera:type="conduit" altera:dir="end">
+        <altera:port_mapping altera:name="tx_in" altera:internal="tx_in"></altera:port_mapping>
+      </altera:interface_mapping>
+      <altera:interface_mapping altera:name="tx_out_n" altera:internal="intel_lvds_0.tx_out_n" altera:type="conduit" altera:dir="end">
+        <altera:port_mapping altera:name="tx_out_n" altera:internal="tx_out_n"></altera:port_mapping>
+      </altera:interface_mapping>
+      <altera:interface_mapping altera:name="tx_out_p" altera:internal="intel_lvds_0.tx_out_p" altera:type="conduit" altera:dir="end">
+        <altera:port_mapping altera:name="tx_out_p" altera:internal="tx_out_p"></altera:port_mapping>
+      </altera:interface_mapping>
+      <altera:interface_mapping altera:name="tx_outclock_n" altera:internal="intel_lvds_0.tx_outclock_n" altera:type="conduit" altera:dir="end">
+        <altera:port_mapping altera:name="tx_outclock_n" altera:internal="tx_outclock_n"></altera:port_mapping>
+      </altera:interface_mapping>
+      <altera:interface_mapping altera:name="tx_outclock_p" altera:internal="intel_lvds_0.tx_outclock_p" altera:type="conduit" altera:dir="end">
+        <altera:port_mapping altera:name="tx_outclock_p" altera:internal="tx_outclock_p"></altera:port_mapping>
+      </altera:interface_mapping>
+    </altera:altera_interface_boundary>
+    <altera:altera_has_warnings>false</altera:altera_has_warnings>
+    <altera:altera_has_errors>false</altera:altera_has_errors>
+  </ipxact:vendorExtensions>
+</ipxact:component>
